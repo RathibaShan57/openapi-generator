@@ -38,6 +38,7 @@ public class Pet  {
 
   private List<Tag> tags = new ArrayList<>();
 
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaCXFClientCodegen", comments = "Generator version: 7.23.0-SNAPSHOT")
 public enum StatusEnum {
 
 AVAILABLE(String.valueOf("available")), PENDING(String.valueOf("pending")), SOLD(String.valueOf("sold"));

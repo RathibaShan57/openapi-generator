@@ -34,6 +34,7 @@ import javax.json.bind.annotation.JsonbCreator;
  */
 @JsonbTypeSerializer(OuterEnumDefaultValue.Serializer.class)
 @JsonbTypeDeserializer(OuterEnumDefaultValue.Deserializer.class)
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.23.0-SNAPSHOT")
 public enum OuterEnumDefaultValue {
   
   PLACED("placed"),

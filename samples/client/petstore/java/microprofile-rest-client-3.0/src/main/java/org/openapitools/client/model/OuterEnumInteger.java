@@ -37,6 +37,7 @@ import jakarta.json.bind.annotation.JsonbCreator;
  */
 @JsonbTypeSerializer(OuterEnumInteger.Serializer.class)
 @JsonbTypeDeserializer(OuterEnumInteger.Deserializer.class)
+@jakarta.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.23.0-SNAPSHOT")
 public enum OuterEnumInteger {
   
   NUMBER_0(0),

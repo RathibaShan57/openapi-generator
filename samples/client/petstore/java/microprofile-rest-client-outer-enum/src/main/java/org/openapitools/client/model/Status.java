@@ -34,6 +34,7 @@ import javax.json.bind.annotation.JsonbCreator;
  */
 @JsonbTypeSerializer(Status.Serializer.class)
 @JsonbTypeDeserializer(Status.Deserializer.class)
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.23.0-SNAPSHOT")
 public enum Status {
   
   AVAILABLE("available"),
